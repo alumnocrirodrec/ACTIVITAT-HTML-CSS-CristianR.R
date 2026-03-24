@@ -1,0 +1,124 @@
+body {
+  background-color: #ffc0cb; /* Rosa claro fondo total */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0px 20px; /* Para que empiece lo más arriba posible */
+}
+
+#inicio {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #008000; /* Verde puro negrita */
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-size: 3.5em;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.link-fundacion {
+  color: #4eb0ff; /* Azul claro */
+  text-decoration: none; /* Sin subrayar */
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+nav {
+  background-color: white;
+  padding: 10px 80px;
+  border-radius: 50px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #4eb0ff;
+  font-weight: bold;
+}
+
+/* --- CUADRO CON TRIPLE COLOR --- */
+section {
+  background-color: #db7093; /* Rosa oscuro interior del cuadro */
+  border: 10px solid #800040; /* Color 1: Morado oscuro (Borde principal) */
+  margin-bottom: 30px;
+  padding: 0;
+  position: relative;
+}
+
+/* Color 2: Franja más oscura justo arriba del título */
+.borde-superior-oscuro {
+  background-color: #4d0026; 
+  height: 10px;
+}
+
+/* Color 3: Rectángulo del título (mismo que el borde) */
+.rectangulo-titulo {
+  background-color: #800040;
+  color: white;
+  font-weight: bold;
+  padding: 8px 20px;
+  text-transform: uppercase;
+  border-bottom: 3px solid #ffc0cb; /* Separación rosa claro */
+}
+
+.content {
+  display: flex;
+  padding: 20px;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.invertir {
+  flex-direction: row-reverse; /* Imagen a la izquierda */
+}
+
+.text {
+  flex: 1;
+  text-align: justify;
+  line-height: 1.4;
+}
+
+/* --- ESTILOS DE TEXTO INTERNO --- */
+.texto-rojo {
+  color: #ff0000; /* Rojo puro intenso */
+  font-weight: bold;
+}
+
+.subrayado-doble-verde {
+  border-top: 2px solid #00ff00; /* Verde neón arriba */
+  border-bottom: 2px solid #00ff00; /* Verde neón abajo */
+  padding: 2px 0;
+}
+
+img.revista {
+  width: 260px;
+  border: 5px solid white; /* Borde blanco grueso */
+}
+
+.back-top {
+  display: inline-block;
+  background-color: white;
+  color: #4eb0ff;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin: 0 0 15px 15px;
+  font-weight: bold;
+}
+
+.linea-final-gruesa {
+  border-top: 10px solid #800040;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: right;
+  padding: 10px 0;
+}
